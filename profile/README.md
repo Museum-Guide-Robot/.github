@@ -65,16 +65,16 @@ Safety & Fault Management --> System Records & Verified Recovery
 
 ## Engineering Teams
 
-This organization is the shared engineering workspace for RIWA. Each section owns its subsystem and collaborates through the system integration repository.
+This organization is the shared engineering workspace for RIWA. Each section owns its subsystem. A dedicated repository is planned for system integration.
 
 | Section | Repository | Scope |
 | --- | --- | --- |
 | AI & Computer Vision | [`ai-computer-vision`](https://github.com/Museum-Guide-Robot/ai-computer-vision) | Vision models, perception, AI and museum knowledge processing. |
-| Software & Games Programming | [`software-games`](https://github.com/Museum-Guide-Robot/software-games) | Visitor interfaces, expressive face, games and interactive experiences. |
-| Autonomous & ROS 2 | [`autonomous-ros2`](https://github.com/Museum-Guide-Robot/autonomous-ros2) | Mapping, localization, planning, navigation and sensor integration. |
-| Electrical Design & Embedded Systems | [`electrical-embedded`](https://github.com/Museum-Guide-Robot/electrical-embedded) | Firmware, motor control, power distribution, protection and hardware interfaces. |
-| Mechanical Design & Manufacturing | [`mechanical-design`](https://github.com/Museum-Guide-Robot/mechanical-design) | CAD, structural design, manufacturing, modular assemblies and service access. |
-| System Integration | [`system-integration`](https://github.com/Museum-Guide-Robot/system-integration) | Cross-subsystem interfaces, integration tests and system-level validation. |
+| Software & Games Programming | [`Software-and-Games-Programming`](https://github.com/Museum-Guide-Robot/Software-and-Games-Programming) | Visitor interfaces, expressive face, games and interactive experiences. |
+| Autonomous & ROS 2 | [`Autonomous-and-ROS2`](https://github.com/Museum-Guide-Robot/Autonomous-and-ROS2) | Mapping, localization, planning, navigation and sensor integration. |
+| Electrical Design & Embedded Systems | [`Electrical-Design-and-Embedded-Systems`](https://github.com/Museum-Guide-Robot/Electrical-Design-and-Embedded-Systems) | Firmware, motor control, power distribution, protection and hardware interfaces. |
+| Mechanical Design & Manufacturing | [`Mechanical-Design-and-Manufacturing`](https://github.com/Museum-Guide-Robot/Mechanical-Design-and-Manufacturing) | CAD, structural design, manufacturing, modular assemblies and service access. |
+| System Integration | `system-integration` (planned) | Cross-subsystem interfaces, integration tests and system-level validation. |
 
 Subsystem repositories are intended for authorized team members. Access depends on organization permissions.
 
